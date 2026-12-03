@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; margin: 0;
+  background: #14101d; color: #f2eefc; line-height: 1.5; }
+header { padding: 2rem 1rem 1rem; text-align: center; }
+header h1 { margin: 0; font-size: 2rem; }
+.sub { color: #b9aed6; max-width: 640px; margin: .5rem auto 0; }
+main { max-width: 680px; margin: 0 auto; padding: 0 1rem 3rem; }
+.card { background: #1f1830; border: 1px solid #352a52; border-radius: 12px;
+  padding: 1rem 1.25rem; margin-top: 1rem; }
+.card h2 { margin-top: 0; font-size: 1.15rem; }
+input[type=text] { width: 100%; padding: .7rem; font-size: 1rem; border-radius: 8px;
+  border: 1px solid #4a3d6e; background: #14101d; color: #f2eefc; }
+button { background: #7c5cff; color: #fff; border: 0; border-radius: 8px;
+  padding: .7rem 1.1rem; font-size: 1rem; cursor: pointer; margin-top: .6rem; }
+button:hover { background: #9377ff; }
+.linklike { background: none; color: #b79cff; padding: 0; margin: 0;
+  font-size: .95rem; text-decoration: underline; }
+.hint, .muted { color: #9d92bd; font-size: .92rem; }
+video { width: 100%; max-width: 360px; display: block; margin: 0 auto;
+  border-radius: 12px; background: #000; }
+.job { border-top: 1px solid #352a52; padding-top: .8rem; margin-top: .8rem; }
+.job h3 { margin: 0 0 .3rem; }
+.job ul { margin: .4rem 0; padding-left: 1.2rem; }
+.ok { color: #7be495; } .bad { color: #ff7a7a; } .warn { color: #ffd479; }
+.dept li { margin-bottom: .35rem; }

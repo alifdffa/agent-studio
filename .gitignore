@@ -1,0 +1,26 @@
+# Generated job outputs (videos, audio, captions) — not committed.
+jobs/*
+!jobs/.gitkeep
+
+# Demo-video working files (frames, cards, intermediates) — not committed.
+# The finished demo mp4 is uploaded to Devpost separately, not via git.
+demo/.frames/
+demo/.cards/
+demo/.check/
+demo/.assemble/
+demo/*.mp4
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets — never commit API keys.
+.env
+
+# OS
+.DS_Store
+
+# IMPORTANT (Kiroween rule): the /.kiro directory MUST be committed.
+# Do NOT add .kiro (or any sub-folder of it) to this file.
+!.kiro/

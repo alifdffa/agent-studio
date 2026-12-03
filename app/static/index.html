@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Studio — What-If Shorts Department</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>🎬 Agent Studio</h1>
+  <p class="sub">A Kiro-powered department that turns a “what if” scenario into a
+  finished vertical Short — Script → Visuals → Animation → Voice → Edit → QA.
+  <strong>No agent can publish. You approve.</strong></p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>New video</h2>
+    <form id="new-job">
+      <input id="scenario" type="text" required maxlength="200"
+        placeholder="What if humans never discovered fire?">
+      <button type="submit">Run pipeline</button>
+    </form>
+    <p class="hint">Try: <button class="linklike" data-fill="What if gravity disappeared for 10 seconds?">gravity</button>
+    · <button class="linklike" data-fill="What if humans never discovered fire?">fire</button>
+    · <button class="linklike" data-fill="What if you could pause time for 10 seconds?">pause time</button></p>
+  </section>
+
+  <section class="card">
+    <h2>Demo — the proof it works</h2>
+    <video src="/demo/video" controls preload="metadata"></video>
+    <p class="hint">“What if gravity disappeared for 10 seconds?” — 47.9 s,
+    1080×1920, built by this exact department. English, low-poly, deliberately
+    janky animation, subtitles only (black outline, no boxes).</p>
+  </section>
+
+  <section class="card">
+    <h2>Jobs</h2>
+    <div id="jobs"><p class="hint">No jobs yet.</p></div>
+  </section>
+
+  <section class="card">
+    <h2>The department</h2>
+    <ol class="dept">
+      <li><b>Script</b> — 3 beats, facts verified, hook in the first 2 s.</li>
+      <li><b>Visuals</b> — Bimo (red beanie), one character, consistent.</li>
+      <li><b>Animation</b> — deliberately janky on purpose. Pose snaps ARE the movement; no screen shake.</li>
+      <li><b>Voice</b> — one consistent narrator, music low underneath.</li>
+      <li><b>Edit</b> — 1080×1920, ~45 s, subtitles only, black outline, no boxes.</li>
+      <li><b>QA gauntlet</b> — a fresh agent judges it. Fail goes back, never to publish.</li>
+    </ol>
+  </section>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>

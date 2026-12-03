@@ -1,0 +1,1 @@
+{"mcpServers":{"whatif-pipeline":{"args":["app/pipeline/mcp_server.py"],"command":"python3","description":"Local pipeline tools: run a stage, read job state, run the QA gate. No network, no hosted model — the tools shell out to ffmpeg and the stage functions only.","env":{}}}}
